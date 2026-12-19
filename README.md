@@ -51,13 +51,14 @@ Snapshot of 18 December 2026; latest recorded status check 18 December 2026, 18:
 | [takedowns.csv](takedowns.csv) | Same table, machine-readable (English) / 동일 표의 기계 판독용 버전(영어) |
 | [METHODOLOGY.md](METHODOLOGY.md) | Sources, rules, attribution standard, exclusions / 출처, 규칙, 귀속 기준, 제외 기준 |
 | [journal/2026-W51.md](journal/2026-W51.md) | Field diary, ISO week 51 of 2026 / 현장 일지, 2026년 ISO 51주차 |
+| [reports/01-platform-response-times.md](reports/01-platform-response-times.md) | Report 01: platform response times after abuse reports, English and Korean / 보고서 01: 악용 신고 이후 플랫폼 대응 시간, 영어와 한국어 |
 | [LICENSE](LICENSE) | CC BY 4.0 |
 
 ## Coming next / 다음 공개 예정
 
-Report 01, a comparison of how long platforms take to act after an abuse report, will be added after the status rechecks scheduled for 17–20 December 2026 are complete. Its figures are not published here yet.
+Report 01, a comparison of how long platforms take to act after an abuse report, is available at [reports/01-platform-response-times.md](reports/01-platform-response-times.md). It uses the snapshot of 18 December 2026 (47 verified removals); later status rechecks may add rows.
 
-악용 신고 이후 플랫폼이 조치하기까지 걸리는 시간을 비교하는 보고서 01은 2026년 12월 17~20일로 예정된 상태 재확인이 끝난 뒤 추가됩니다. 해당 수치는 아직 이곳에 공개하지 않습니다.
+악용 신고 이후 플랫폼이 조치하기까지 걸리는 시간을 비교하는 보고서 01은 [reports/01-platform-response-times.md](reports/01-platform-response-times.md)에서 볼 수 있습니다. 2026년 12월 18일 스냅샷(검증된 제거 47건)을 사용하며, 이후 상태 재확인으로 행이 추가될 수 있습니다.
 
 ## License / 라이선스
 
