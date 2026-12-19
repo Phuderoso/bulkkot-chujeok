@@ -31,17 +31,17 @@ This repository tracks malicious accounts, repositories, packages and domains ti
 
 ## Live takedown summary / 실시간 차단 요약
 
-Snapshot of 17 December 2026; latest recorded status check 16 December 2026, 22:32 PT (America/Vancouver).
-2026년 12월 17일 기준. 마지막으로 기록된 상태 확인: 2026년 12월 16일 22:32 PT (America/Vancouver).
+Snapshot of 18 December 2026; latest recorded status check 18 December 2026, 18:30 PT (America/Vancouver).
+2026년 12월 18일 기준. 마지막으로 기록된 상태 확인: 2026년 12월 18일 18:30 PT (America/Vancouver).
 
 | Platform / 플랫폼 | Verified removals observed after our report / 신고 이후 관찰·검증된 제거 |
 |---|---:|
-| GitHub | 16 |
-| npm | 15 |
-| Domain registrars / 도메인 등록기관 | 3 |
+| GitHub | 18 |
+| npm | 23 |
+| Domain registrars / 도메인 등록기관 | 4 |
 | GitLab | 1 |
 | Codeberg | 1 |
-| **Total / 합계** | **36** |
+| **Total / 합계** | **47** |
 
 ## Contents / 구성
 
