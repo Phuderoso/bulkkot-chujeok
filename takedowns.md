@@ -2,8 +2,8 @@
 
 # 신고 이후 관찰된 차단 목록
 
-Snapshot: 18 December 2026. Latest recorded status check: 18 December 2026, 18:30 PT (America/Vancouver, UTC-7).
-기준 시점: 2026년 12월 18일. 마지막으로 기록된 상태 확인: 2026년 12월 18일 18:30 PT (America/Vancouver, UTC-7).
+Snapshot: 23 December 2026. Latest recorded status check: 23 December 2026, 16:20 PT (America/Vancouver, UTC-7).
+기준 시점: 2026년 12월 23일. 마지막으로 기록된 상태 확인: 2026년 12월 23일 16:20 PT (America/Vancouver, UTC-7).
 
 Machine-readable version / 기계 판독용 버전: [`takedowns.csv`](takedowns.csv)
 
@@ -11,12 +11,12 @@ Machine-readable version / 기계 판독용 버전: [`takedowns.csv`](takedowns.
 
 | Platform / 플랫폼 | Verified removals observed after our report / 신고 이후 관찰·검증된 제거 |
 |---|---:|
-| GitHub | 18 |
+| GitHub | 31 |
 | npm | 23 |
 | Domain registrars / 도메인 등록기관 | 4 |
 | GitLab | 1 |
 | Codeberg | 1 |
-| **Total / 합계** | **47** |
+| **Total / 합계** | **60** |
 
 The counter changes only when a removal is verified in our submission and follow-up records.
 이 수치는 신고 및 후속 기록에서 제거가 검증될 때만 변경됩니다.
@@ -86,6 +86,19 @@ All times are PT (America/Vancouver, UTC-7). When a removal happened between two
 | K045 | npm | npmjs[.]com/package/@tabrex/bs58 | 2026-12-17 15:14 PT | 2026-12-17 15:52 PT (registry time.modified; replaced by 0.0.1-security) | 0.63 h | npm public registry metadata (registry.npmjs[.]org); only versions 0.0.0-stage and 0.0.1-security | Malware, no country attribution (listed by OpenSourceMalware in its wel1dropper package list, which does not attribute a country; also recorded as malicious in OSV) | https://github.com/OpenSourceMalware/wel1dropper | Published before the report (registry metadata, 2026-12-17 ~13:52 PT). GitHub Trust & Safety confirmed a terms violation and action taken (2026-12-17 15:48 PT). Still a security holding package on 2026-12-18. Observed post-report removal; causation not claimed. |
 | K046 | GitHub | github[.]com/starangel0620-pro | 2026-12-18 06:11 PT (repo starangel0620-pro/royal-city-poc-old reported 2026-12-18 08:18 PT) | between 2026-12-18 08:13 and 2026-12-18 10:07 PT (account and its reported repos 404) | ~2.0-4.0 h | GitHub public REST API + public page, HTTP 404 | Malware lure, no country attribution (reported as active malware; VS Code task/terminal-profile abuse described by SEAL for Contagious Interview, campaign-level; this account is not named by the source) | https://radar.securityalliance.org/vs-code-tasks-abuse-by-contagious-interview-dprk | The account and its reported repos were still 200 at 2026-12-18 08:13 PT. Whether GitHub removed the account or the owner deleted it is not known. Still 404 on 2026-12-18. Observed post-report removal; causation not claimed. |
 | K047 | Domain registrar (Unstoppable Domains) | tanxilabs[.]com | 2026-12-17 11:14 PT (registrar abuse email; resubmitted 2026-12-17 13:44 PT via the CleanDNS abuse form at the registrar's request) | RDAP last changed 2026-12-17 14:30 PT (client hold, NXDOMAIN) | ~3.3 h after the email; ~0.8 h after the form resubmission | RDAP registry status + DNS-over-HTTPS | DPRK Contagious Interview campaign (Atlassian attributes the campaign to North Korean threat actors with high confidence; source lists this domain in its IOCs) | https://www.atlassian.com/blog/how-we-build/disrupting-contagious-interview | Resolved (A record) with no hold at the time of the report. Still on client hold with NXDOMAIN on 2026-12-18. Observed post-report hold; causation not claimed. |
+| K048 | GitHub | `github[.]com/crypto-million/Landlayer` | 2026-12-11 01:29 PT | between 2026-12-14 14:35 and 2026-12-14 18:38 PT (account and repo 404) | ~3.6-3.7 d | WaterPlum / DPRK ([source](https://apiiro.com/blog/north-korean-hackers-keylogger-database)) |
+| K049 | GitHub | `github[.]com/zhenghua314/landlayer_PoC_v1` | 2026-12-11 01:40 PT (details reply 2026-12-11 14:22 PT) | between 2026-12-16 06:33 and 2026-12-16 10:34 PT (account and repo 404) | ~5.2-5.4 d | Malware lure, no country attribution ([source](https://apiiro.com/blog/north-korean-hackers-keylogger-database)) |
+| K050 | GitHub | `github[.]com/headhunter705` | 2026-12-11 01:29 PT (7-day follow-up 2026-12-18 02:37 PT) | between 2026-12-19 and 2026-12-23 16:04 PT (account and 4 repos 404) | ~8-12 d | WaterPlum / DPRK ([source](https://apiiro.com/blog/north-korean-hackers-keylogger-database)) |
+| K051 | GitHub | `github[.]com/liolioluo/log-server` | 2026-12-17 18:06 PT | between 2026-12-19 and 2026-12-23 16:04 PT (repo 404) | ~2-6 d | Malware / WaterPlum fork ([source](https://apiiro.com/blog/north-korean-hackers-keylogger-database)) |
+| K052 | GitHub | `github[.]com/software-A04/skill-test` | 2026-12-18 06:12 PT | between 2026-12-20 20:23 PT and 2026-12-22 19:35 PT (account and repo 404) | ~2.6-4.6 d | Malware lure, no country attribution ([source](https://apiiro.com/blog/north-korean-hackers-keylogger-database)) |
+| K053 | GitHub | `github[.]com/software-A02/3Dchess-game` | 2026-12-18 08:17 PT | between 2026-12-20 20:23 PT and 2026-12-22 19:35 PT (repo 404) | ~2.5-4.5 d | Malware lure, no country attribution ([source](https://apiiro.com/blog/north-korean-hackers-keylogger-database)) |
+| K054 | GitHub | `github[.]com/poptees73-droid/brain-modal` | 2026-12-18 14:30 PT | between 2026-12-19 and 2026-12-23 16:04 PT (account and repo 404) | ~1-5 d | Malware / credential drainer, no country attribution ([source](https://github.com/Phuderoso/bulkkot-chujeok/blob/main/METHODOLOGY.md)) |
+| K055 | GitHub | `github[.]com/0xninja-v2-pro` | 2026-12-18 14:30 PT | between 2026-12-19 and 2026-12-23 16:04 PT (account and 3 repos 404) | ~1-5 d | Malware / credential drainer, no country attribution ([source](https://github.com/Phuderoso/bulkkot-chujeok/blob/main/METHODOLOGY.md)) |
+| K056 | GitHub | `github[.]com/Technical-Assessment-HQ` | 2026-12-18 20:20 PT | between 2026-12-19 and 2026-12-23 16:04 PT (org/account and repos 404) | ~1-5 d | Malware lure, no country attribution ([source](https://github.com/Phuderoso/bulkkot-chujeok/blob/main/METHODOLOGY.md)) |
+| K057 | GitHub | `github[.]com/Rare-Network-MD/Altrix` | 2026-12-18 20:20 PT | between 2026-12-19 and 2026-12-23 16:04 PT (repo 404) | ~1-5 d | Malware lure, no country attribution ([source](https://github.com/Phuderoso/bulkkot-chujeok/blob/main/METHODOLOGY.md)) |
+| K058 | GitHub | `github[.]com/0xhelen/Defi` | 2026-12-18 22:21 PT | between 2026-12-19 and 2026-12-23 16:04 PT (repo 404) | ~1-5 d | Malware lure, no country attribution ([source](https://github.com/Phuderoso/bulkkot-chujeok/blob/main/METHODOLOGY.md)) |
+| K059 | GitHub | `github[.]com/ericcall` | 2026-12-18 22:21 PT | between 2026-12-19 and 2026-12-23 16:04 PT (account and 4 repos 404) | ~1-5 d | Malware lure, no country attribution ([source](https://osv.dev/vulnerability/MAL-2026-10497)) |
+| K060 | GitHub | `github[.]com/minercraft392` | 2026-12-12 08:12 PT | between 2026-12-19 04:10 PT and 2026-12-23 16:04 PT (account and 8 repos 404) | ~7-11 d | Operation GitPower / Kimsuky ([source](https://scanmalware.com/hunts/a355f5d5-d0f9-4be3-81d3-4eaa49b7cc49)) |
 
 ## Intentionally excluded / 의도적으로 제외한 항목
 
