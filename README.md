@@ -31,17 +31,17 @@ This repository tracks malicious accounts, repositories, packages and domains ti
 
 ## Live takedown summary / 실시간 차단 요약
 
-Snapshot of 18 December 2026; latest recorded status check 18 December 2026, 18:30 PT (America/Vancouver).
-2026년 12월 18일 기준. 마지막으로 기록된 상태 확인: 2026년 12월 18일 18:30 PT (America/Vancouver).
+Snapshot of 25 December 2026; latest recorded status check 25 December 2026, 18:27 PT (America/Vancouver).
+2026년 12월 25일 기준. 마지막으로 기록된 상태 확인: 2026년 12월 25일 18:27 PT (America/Vancouver).
 
 | Platform / 플랫폼 | Verified removals observed after our report / 신고 이후 관찰·검증된 제거 |
 |---|---:|
-| GitHub | 18 |
+| GitHub | 37 |
 | npm | 23 |
 | Domain registrars / 도메인 등록기관 | 4 |
 | GitLab | 1 |
 | Codeberg | 1 |
-| **Total / 합계** | **47** |
+| **Total / 합계** | **66** |
 
 ## Contents / 구성
 
@@ -51,6 +51,7 @@ Snapshot of 18 December 2026; latest recorded status check 18 December 2026, 18:
 | [takedowns.csv](takedowns.csv) | Same table, machine-readable (English) / 동일 표의 기계 판독용 버전(영어) |
 | [METHODOLOGY.md](METHODOLOGY.md) | Sources, rules, attribution standard, exclusions / 출처, 규칙, 귀속 기준, 제외 기준 |
 | [journal/2026-W51.md](journal/2026-W51.md) | Field diary, ISO week 51 of 2026 / 현장 일지, 2026년 ISO 51주차 |
+| [journal/2026-W52.md](journal/2026-W52.md) | Field diary, ISO week 52 of 2026 / 현장 일지, 2026년 ISO 52주차 |
 | [reports/01-platform-response-times.md](reports/01-platform-response-times.md) | Report 01: platform response times after abuse reports, English and Korean / 보고서 01: 악용 신고 이후 플랫폼 대응 시간, 영어와 한국어 |
 | [LICENSE](LICENSE) | CC BY 4.0 |
 
