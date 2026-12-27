@@ -53,6 +53,7 @@ Snapshot of 25 December 2026; latest recorded status check 25 December 2026, 18:
 | [journal/2026-W51.md](journal/2026-W51.md) | Field diary, ISO week 51 of 2026 / 현장 일지, 2026년 ISO 51주차 |
 | [journal/2026-W52.md](journal/2026-W52.md) | Field diary, ISO week 52 of 2026 / 현장 일지, 2026년 ISO 52주차 |
 | [reports/01-platform-response-times.md](reports/01-platform-response-times.md) | Report 01: platform response times after abuse reports, English and Korean / 보고서 01: 악용 신고 이후 플랫폼 대응 시간, 영어와 한국어 |
+| [reports/02-registrar-dns-abuse-escalation.md](reports/02-registrar-dns-abuse-escalation.md) | Report 02: registrar DNS Abuse escalation under ICANN RAA 3.18.2, English and Korean / 보고서 02: ICANN RAA 3.18.2에 따른 도메인 등록기관 DNS 악용 에스컬레이션, 영어와 한국어 |
 | [LICENSE](LICENSE) | CC BY 4.0 |
 
 ## Coming next / 다음 공개 예정
@@ -60,6 +61,10 @@ Snapshot of 25 December 2026; latest recorded status check 25 December 2026, 18:
 Report 01, a comparison of how long platforms take to act after an abuse report, is available at [reports/01-platform-response-times.md](reports/01-platform-response-times.md). It uses the snapshot of 18 December 2026 (47 verified removals); later status rechecks may add rows.
 
 악용 신고 이후 플랫폼이 조치하기까지 걸리는 시간을 비교하는 보고서 01은 [reports/01-platform-response-times.md](reports/01-platform-response-times.md)에서 볼 수 있습니다. 2026년 12월 18일 스냅샷(검증된 제거 47건)을 사용하며, 이후 상태 재확인으로 행이 추가될 수 있습니다.
+
+Report 02, a case study on split registrar/hosting DNS Abuse escalation under ICANN RAA 3.18.2 and EU DSA, is available at [reports/02-registrar-dns-abuse-escalation.md](reports/02-registrar-dns-abuse-escalation.md).
+
+ICANN RAA 3.18.2 및 EU DSA에 따른 등록기관/호스팅 분리 DNS 악용 에스컬레이션 사례 연구인 보고서 02는 [reports/02-registrar-dns-abuse-escalation.md](reports/02-registrar-dns-abuse-escalation.md)에서 볼 수 있습니다.
 
 ## License / 라이선스
 
